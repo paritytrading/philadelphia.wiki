@@ -4,6 +4,4 @@ Philadelphia is a Financial Information Exchange (FIX) engine for the JVM.
 
 - See **[[FAQ]]** for answers to frequently asked questions about Philadelphia
 
-- Read **[[Articles]]** about Philadelphia
-
 - See **[[Applications]]** for Philadelphia use cases
